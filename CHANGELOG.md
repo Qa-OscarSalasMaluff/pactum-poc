@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.0] - 2026-12-21
+- Add new e2e test in public API https://restful-booker.herokuapp.com
+- Old tests are kept
+
 ## [1.1.0] - 2026-11-27
 - Add pipeline of execution in github
 
